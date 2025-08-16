@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brand: #0ea5e9;
+}
+
+html, body, #app {
+  height: 100%;
+}
