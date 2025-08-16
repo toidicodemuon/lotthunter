@@ -1,34 +1,21 @@
 {
-  "name": "vietlott-demo-skeleton",
+  "name": "vue-ticket-app",
+  "version": "0.1.0",
   "private": true,
-  "version": "0.0.1",
-  "type": "module",
+  "description": "Demo ứng dụng dò vé Vietlott 6/55 xây dựng bằng Vue 3 và Tailwind CSS với khả năng mở rộng dùng Quasar.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "lint": "eslint ."
+    "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.4.0",
-    "vue-router": "^4.3.0",
-    "pinia": "^2.1.7",
-    "@vueuse/core": "^10.11.0",
-    "@vueuse/motion": "^2.2.5",
-    "@headlessui/vue": "^1.7.23",
-    "vue-sonner": "^1.1.4",
-    "zod": "^3.23.8",
-    "dayjs": "^1.11.11"
+    "vue": "^3.3.4"
   },
   "devDependencies": {
-    "vite": "^5.4.0",
-    "typescript": "^5.5.0",
-    "@types/node": "^20.14.0",
-    "eslint": "^9.6.0",
-    "@vue/eslint-config-typescript": "^13.0.0",
-    "autoprefixer": "^10.4.19",
-    "postcss": "^8.4.38",
-    "tailwindcss": "^3.4.7",
-    "vite-plugin-pwa": "^0.20.0"
+    "@vitejs/plugin-vue": "^4.3.4",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.3.3",
+    "vite": "^4.5.0"
   }
 }
